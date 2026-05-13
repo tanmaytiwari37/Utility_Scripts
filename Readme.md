@@ -107,7 +107,7 @@ Goodbye!
 
 ## 👤 About Me
 
-**Tanmay Tiwari** — 1st-year B.Tech Aerospace Engineering, VIT Bhopal
+**Tanmay Tiwari** — B.Tech Aerospace Engineering, VIT Bhopal
 
 - 🌐 GitHub: [@tanmaytiwari37](https://github.com/tanmaytiwari37)
 - 📧 itanmaytiwari37@gmail.com
